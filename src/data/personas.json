@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Emma",
+    "boosts": ["Calm & quiet", "Elegant", "Wellness & retreats", "Cafés & bookstores"]
+  },
+  {
+    "name": "Luca", 
+    "boosts": ["Art & culture", "Shopping & design", "Cafés & bookstores"]
+  },
+  {
+    "name": "Alice",
+    "boosts": ["Nature escapes", "Hidden bars & wine spots", "Boutique hotels"]
+  }
+]

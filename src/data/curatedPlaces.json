@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "name": "Chiltern Firehouse",
+    "city": "London",
+    "tags": ["design", "premium", "nightlife", "buzzy", "celebrity", "romantic"],
+    "description": "A buzzy restaurant and hotel known for design-forward interiors and celebrity spotting in a converted Victorian fire station.",
+    "image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 2,
+    "name": "69 Colebrooke Row",
+    "city": "London", 
+    "tags": ["hidden", "cocktails", "intimate", "premium", "sophisticated"],
+    "description": "A tiny, unmarked cocktail bar where molecular mixology meets intimate atmosphere. No sign, just exceptional drinks.",
+    "image": "https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 3,
+    "name": "The Zetter Townhouse",
+    "city": "London",
+    "tags": ["boutique", "elegant", "design", "intimate", "quirky"],
+    "description": "A Georgian gem in Marylebone with antique curiosities, vintage cocktails, and refined British eccentricity.",
+    "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 4,
+    "name": "Sketch",
+    "city": "London",
+    "tags": ["design", "premium", "cultural", "unique", "artistic", "buzzy"],
+    "description": "A surreal dining wonderland with pink pods, avant-garde art installations, and Michelin-starred cuisine.",
+    "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 5,
+    "name": "Noble Green Coffee",
+    "city": "London",
+    "tags": ["local", "authentic", "calm", "specialty-coffee", "sustainable"],
+    "description": "A specialty coffee roastery in King's Cross where sustainability meets exceptional single-origin beans.",
+    "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 6,
+    "name": "Casa Bonay",
+    "city": "Barcelona",
+    "tags": ["boutique", "buzzy", "design", "social", "creative", "local"],
+    "description": "A vibrant creative hub in Gràcia where local artists, travelers, and design lovers converge in beautifully curated spaces.",
+    "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 7,
+    "name": "Disfrutar",
+    "city": "Barcelona",
+    "tags": ["premium", "cultural", "elegant", "culinary", "michelin", "sophisticated"],
+    "description": "A temple to culinary innovation where former elBulli chefs transform Mediterranean flavors into edible poetry.",
+    "image": "https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 8,
+    "name": "Satan's Coffee Corner",
+    "city": "Barcelona",
+    "tags": ["local", "design", "calm", "authentic", "specialty-coffee", "minimalist"],
+    "description": "A minimalist coffee sanctuary in El Born where specialty beans meet industrial design in perfect harmony.",
+    "image": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 9,
+    "name": "Bar Mut",
+    "city": "Barcelona",
+    "tags": ["natural-wine", "hidden", "local", "intimate", "authentic", "tapas"],
+    "description": "A tiny natural wine bar hidden in Eixample, where locals gather over exceptional wines and creative tapas.",
+    "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 10,
+    "name": "Aire Ancient Baths",
+    "city": "Barcelona",
+    "tags": ["wellness", "calm", "romantic", "intimate", "unique", "spa"],
+    "description": "Ancient Roman bathing rituals reimagined in candlelit chambers, offering a transcendent escape from the modern world.",
+    "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 11,
+    "name": "Hôtel des Grands Boulevards",
+    "city": "Paris",
+    "tags": ["boutique", "elegant", "design", "romantic", "sophisticated", "premium"],
+    "description": "A Belle Époque beauty reimagined with contemporary flair, where Parisian elegance meets modern sophistication.",
+    "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 12,
+    "name": "Experimental Cocktail Club",
+    "city": "Paris",
+    "tags": ["hidden", "cocktails", "sophisticated", "intimate", "premium", "speakeasy"],
+    "description": "A speakeasy-style haven in the Marais where innovative cocktails are crafted with the precision of haute couture.",
+    "image": "https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 13,
+    "name": "Café de Flore",
+    "city": "Paris",
+    "tags": ["cultural", "authentic", "literary", "sophisticated", "historic", "iconic"],
+    "description": "The legendary literary café where Sartre and de Beauvoir held court, still serving exceptional coffee with intellectual atmosphere.",
+    "image": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 14,
+    "name": "Palais de Tokyo",
+    "city": "Paris",
+    "tags": ["cultural", "artistic", "contemporary", "design", "unique", "creative"],
+    "description": "A cutting-edge contemporary art center in brutalist architecture, showcasing the most innovative artists of our time.",
+    "image": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 15,
+    "name": "L'Ami Jean",
+    "city": "Paris",
+    "tags": ["authentic", "buzzy", "local", "natural-wine", "traditional", "intimate"],
+    "description": "A raucous Basque bistro where bold flavors and natural wines create an atmosphere of joyful culinary chaos.",
+    "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 16,
+    "name": "The High Line Hotel",
+    "city": "New York",
+    "tags": ["boutique", "elegant", "design", "sophisticated", "historic", "premium"],
+    "description": "A Gothic Revival boutique hotel in Chelsea where 19th-century architecture meets contemporary luxury and personalized service.",
+    "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 17,
+    "name": "Please Don't Tell",
+    "city": "New York",
+    "tags": ["hidden", "cocktails", "speakeasy", "intimate", "premium", "unique"],
+    "description": "A secret cocktail lounge hidden behind a phone booth in a hot dog shop, serving craft cocktails in an intimate speakeasy setting.",
+    "image": "https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 18,
+    "name": "Blue Bottle Coffee",
+    "city": "New York",
+    "tags": ["specialty-coffee", "minimalist", "design", "calm", "sustainable", "artisanal"],
+    "description": "A minimalist coffee temple where Japanese precision meets California craft, serving single-origin beans with meticulous attention to detail.",
+    "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 19,
+    "name": "The Whitney Museum",
+    "city": "New York",
+    "tags": ["cultural", "artistic", "design", "contemporary", "sophisticated", "premium"],
+    "description": "Renzo Piano's architectural masterpiece in the Meatpacking District, showcasing the best of American contemporary art.",
+    "image": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 20,
+    "name": "Gramercy Tavern",
+    "city": "New York",
+    "tags": ["sophisticated", "premium", "culinary", "elegant", "seasonal", "authentic"],
+    "description": "A sophisticated tavern serving seasonal American cuisine with impeccable service in a warm, welcoming atmosphere.",
+    "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 21,
+    "name": "Memmo Alfama Hotel",
+    "city": "Lisbon",
+    "tags": ["boutique", "romantic", "design", "sophisticated", "premium", "views"],
+    "description": "A refined sanctuary perched above Alfama's cobblestone streets, where contemporary luxury meets Lisbon's soulful heritage.",
+    "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 22,
+    "name": "Pensão Amor",
+    "city": "Lisbon",
+    "tags": ["unique", "quirky", "cocktails", "buzzy", "artistic", "eclectic"],
+    "description": "A former brothel turned eclectic cocktail bar in Cais do Sodré, where vintage erotica meets craft cocktails in theatrical surroundings.",
+    "image": "https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 23,
+    "name": "The Breakfast Club",
+    "city": "Lisbon",
+    "tags": ["specialty-coffee", "cozy", "local", "authentic", "calm", "artisanal"],
+    "description": "A cozy specialty coffee café in Príncipe Real where locals gather over exceptional brews and homemade pastries.",
+    "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 24,
+    "name": "Museu Nacional do Azulejo",
+    "city": "Lisbon",
+    "tags": ["cultural", "artistic", "historic", "sophisticated", "unique", "authentic"],
+    "description": "A stunning Portuguese tile art museum housed in a former convent, showcasing centuries of azulejo craftsmanship.",
+    "image": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 25,
+    "name": "Taberna Real",
+    "city": "Lisbon",
+    "tags": ["hidden", "authentic", "local", "natural-wine", "intimate", "traditional"],
+    "description": "An intimate cellar restaurant in Chiado where traditional Portuguese flavors meet natural wines, hidden from tourist trails but beloved by locals.",
+    "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&h=600&fit=crop"
+  }
+]

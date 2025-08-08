@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Memmo Alfama Hotel",
+    "type": "Boutique stay",
+    "location": "Lisbon",
+    "vibe": "Romantic",
+    "experiences": ["Boutique hotels", "Art & culture"],
+    "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=600&fit=crop",
+    "description": "A refined sanctuary perched above Alfama's cobblestone streets, where contemporary luxury meets Lisbon's soulful heritage."
+  },
+  {
+    "id": 2,
+    "name": "Taberna Real",
+    "type": "Wine bar",
+    "location": "Lisbon",
+    "vibe": "Local & low-key",
+    "experiences": ["Hidden bars & wine spots", "Art & culture"],
+    "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&h=600&fit=crop",
+    "description": "An intimate cellar where locals gather over natural wines and petiscos, hidden from the tourist trails of Bairro Alto."
+  },
+  {
+    "id": 3,
+    "name": "Café A Brasileira",
+    "type": "Design café",
+    "location": "Lisbon",
+    "vibe": "Sophisticated",
+    "experiences": ["Cafés & bookstores", "Art & culture"],
+    "image": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&h=600&fit=crop",
+    "description": "A historic coffeehouse where Fernando Pessoa once penned verses, now serving exceptional espresso alongside literary history."
+  },
+  {
+    "id": 4,
+    "name": "The Zetter Townhouse",
+    "type": "Boutique stay",
+    "location": "London",
+    "vibe": "Elegant",
+    "experiences": ["Boutique hotels", "Shopping & design"],
+    "image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&h=600&fit=crop",
+    "description": "A Georgian gem in Marylebone where antique curiosities and modern comforts create an atmosphere of refined eccentricity."
+  },
+  {
+    "id": 5,
+    "name": "Sketch",
+    "type": "Restaurant",
+    "location": "London",
+    "vibe": "Playful",
+    "experiences": ["Stylish restaurants", "Art & culture"],
+    "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&h=600&fit=crop",
+    "description": "A surreal dining wonderland where pink pods and avant-garde art transform every meal into an unforgettable performance."
+  },
+  {
+    "id": 6,
+    "name": "69 Colebrooke Row",
+    "type": "Wine bar",
+    "location": "London",
+    "vibe": "Sophisticated",
+    "experiences": ["Hidden bars & wine spots", "Art & culture"],
+    "image": "https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=800&h=600&fit=crop",
+    "description": "A molecular cocktail laboratory disguised as an intimate bar, where each drink is a precisely crafted work of liquid art."
+  },
+  {
+    "id": 7,
+    "name": "Casa Bonay",
+    "type": "Boutique stay",
+    "location": "Barcelona",
+    "vibe": "Buzzy & social",
+    "experiences": ["Boutique hotels", "Shopping & design"],
+    "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&h=600&fit=crop",
+    "description": "A vibrant creative hub in Gràcia where local artists, travelers, and design lovers converge in beautifully curated spaces."
+  },
+  {
+    "id": 8,
+    "name": "Disfrutar",
+    "type": "Restaurant",
+    "location": "Barcelona",
+    "vibe": "Elegant",
+    "experiences": ["Stylish restaurants", "Art & culture"],
+    "image": "https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&h=600&fit=crop",
+    "description": "A temple to culinary innovation where former elBulli chefs transform Mediterranean flavors into edible poetry."
+  },
+  {
+    "id": 9,
+    "name": "Satan's Coffee Corner",
+    "type": "Design café",
+    "location": "Barcelona",
+    "vibe": "Local & low-key",
+    "experiences": ["Cafés & bookstores", "Shopping & design"],
+    "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=800&h=600&fit=crop",
+    "description": "A minimalist coffee sanctuary in El Born where specialty beans meet industrial design in perfect harmony."
+  },
+  {
+    "id": 10,
+    "name": "Hôtel des Grands Boulevards",
+    "type": "Boutique stay",
+    "location": "Paris",
+    "vibe": "Romantic",
+    "experiences": ["Boutique hotels", "Art & culture"],
+    "image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&h=600&fit=crop",
+    "description": "A Belle Époque beauty reimagined with contemporary flair, where Parisian elegance meets modern sophistication."
+  },
+  {
+    "id": 11,
+    "name": "L'Ami Jean",
+    "type": "Restaurant",
+    "location": "Paris",
+    "vibe": "Buzzy & social",
+    "experiences": ["Stylish restaurants", "Hidden bars & wine spots"],
+    "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&h=600&fit=crop",
+    "description": "A raucous bistro where Basque-inspired dishes and natural wines create an atmosphere of joyful culinary chaos."
+  },
+  {
+    "id": 12,
+    "name": "Experimental Cocktail Club",
+    "type": "Wine bar",
+    "location": "Paris",
+    "vibe": "Sophisticated",
+    "experiences": ["Hidden bars & wine spots", "Art & culture"],
+    "image": "https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=800&h=600&fit=crop",
+    "description": "A speakeasy-style haven where innovative cocktails are crafted with the precision of haute couture."
+  },
+  {
+    "id": 13,
+    "name": "Hotel de Russie",
+    "type": "Boutique stay",
+    "location": "Rome",
+    "vibe": "Elegant",
+    "experiences": ["Boutique hotels", "Wellness & retreats"],
+    "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=600&fit=crop",
+    "description": "A neoclassical palace with secret gardens, where Roman grandeur meets contemporary luxury in the heart of the eternal city."
+  },
+  {
+    "id": 14,
+    "name": "Glass Hostaria",
+    "type": "Restaurant",
+    "location": "Rome",
+    "vibe": "Sophisticated",
+    "experiences": ["Stylish restaurants", "Art & culture"],
+    "image": "https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&h=600&fit=crop",
+    "description": "A modern culinary temple in Trastevere where traditional Roman flavors are elevated through contemporary technique."
+  },
+  {
+    "id": 15,
+    "name": "Salotto 42",
+    "type": "Design café",
+    "location": "Rome",
+    "vibe": "Calm & quiet",
+    "experiences": ["Cafés & bookstores", "Shopping & design"],
+    "image": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&h=600&fit=crop",
+    "description": "An elegant literary salon near the Pantheon where aperitivos and artisanal coffee are served among design books and vintage furniture."
+  },
+  {
+    "id": 16,
+    "name": "Tate Modern",
+    "type": "Gallery",
+    "location": "London",
+    "vibe": "Buzzy & social",
+    "experiences": ["Art & culture", "Shopping & design"],
+    "image": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=600&fit=crop",
+    "description": "A powerhouse of contemporary art housed in a former power station, where cutting-edge exhibitions spark conversations and inspire."
+  },
+  {
+    "id": 17,
+    "name": "Aire Ancient Baths",
+    "type": "Wellness retreat",
+    "location": "Barcelona",
+    "vibe": "Calm & quiet",
+    "experiences": ["Wellness & retreats", "Art & culture"],
+    "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=600&fit=crop",
+    "description": "Ancient Roman bathing rituals reimagined in candlelit chambers, offering a transcendent escape from the modern world."
+  },
+  {
+    "id": 18,
+    "name": "Musée Rodin",
+    "type": "Gallery",
+    "location": "Paris",
+    "vibe": "Romantic",
+    "experiences": ["Art & culture", "Nature escapes"],
+    "image": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=600&fit=crop",
+    "description": "Sculpture gardens and intimate galleries where Rodin's masterpieces create moments of profound beauty and contemplation."
+  }
+]
